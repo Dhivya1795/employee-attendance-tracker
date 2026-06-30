@@ -1,0 +1,56 @@
+{
+    "admin": [
+        {
+            "date": "2025-09-19 09:12:49",
+            "status": "Absent"
+        },
+        {
+            "date": "2025-09-19 09:12:53",
+            "status": "Present"
+        },
+        {
+            "date": "2025-09-19 09:15:02",
+            "status": "Absent"
+        },
+        {
+            "date": "2025-09-20 10:28:16",
+            "status": "Present"
+        },
+        {
+            "date": "2025-09-20 10:28:16",
+            "status": "Present"
+        },
+        {
+            "date": "2025-09-20 10:28:22",
+            "status": "Present"
+        },
+        {
+            "date": "2025-09-20 10:28:25",
+            "status": "Absent"
+        }
+    ],
+    "Dhivya M B": [
+        {
+            "date": "2026-06-30 08:05:07",
+            "status": "Present"
+        }
+    ],
+    "Dhivya": [
+        {
+            "date": "2026-06-30 08:06:20",
+            "status": "Absent"
+        },
+        {
+            "date": "2026-06-30 08:07:07",
+            "status": "Absent"
+        },
+        {
+            "date": "2026-06-30 08:07:10",
+            "status": "Present"
+        },
+        {
+            "date": "2026-06-30 08:07:12",
+            "status": "Present"
+        }
+    ]
+}
